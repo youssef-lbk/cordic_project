@@ -1,0 +1,1 @@
+var modelInfo = {model:"xor_calc_app"};var modelHierarchy=[{model:"xor_calc_app",relativePath:"_internal.html",parent:"null"},];var AddCode = true;var rptComponent = "HDL";

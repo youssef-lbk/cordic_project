@@ -1,0 +1,991 @@
+{
+  "CodeGenStatus": {
+    "clockReportDatt": {
+      "modelBaseRate": 0.2,
+      "dutBaseRate": 0.2,
+      "overSampleRequest": 1,
+      "clockData": {
+        "name": "",
+        "sampleTime": 0.2,
+        "ratio": 1,
+        "domain": -1
+      },
+      "inData": [
+        {
+          "signalName": "v1",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "b5",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "v2",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "v3",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "v4",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "a1",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "a2",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "a3",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "a4",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "y_pred",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "y_port",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "x1",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "x2",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "w11",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "w12",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "w21",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "w22",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "w31",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "w32",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "w41",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "w42",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "b1",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "b2",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "b3",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "b4",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        }
+      ],
+      "outData": [
+        {
+          "signalName": "new_v1",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_v2",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_v3",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_v4",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_b5",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_w11",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_w12",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_w21",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_w22",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_w31",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_w32",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_w41",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_w42",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_b1",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_b2",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_b3",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        },
+        {
+          "signalName": "new_b4",
+          "clockingName": "",
+          "sampleTime": 0.2,
+          "domain": -1
+        }
+      ],
+      "clockEnableData": []
+    }
+  },
+  "GenFileList": [
+    "mlSubsystem.vhd",
+    "mlcordic_VLC_stage_10.vhd",
+    "mlcordic_VLC_stage_11.vhd",
+    "mlcordic_VLC_stage_12.vhd",
+    "mlcordic_VLC_stage_13.vhd",
+    "mlcordic_VLC_stage_14.vhd",
+    "mlcordic_VLC_stage_15.vhd",
+    "mlcordic_VLC_stage_2.vhd",
+    "mlcordic_VLC_stage_3.vhd",
+    "mlcordic_VLC_stage_4.vhd",
+    "mlcordic_VLC_stage_5.vhd",
+    "mlcordic_VLC_stage_6.vhd",
+    "mlcordic_VLC_stage_7.vhd",
+    "mlcordic_VLC_stage_8.vhd",
+    "mlcordic_VLC_stage_9.vhd",
+    "mlVLC.vhd",
+    "mlVLC_block.vhd",
+    "mlcordic_stage_0.vhd",
+    "mlcordic_stage_1.vhd",
+    "mlcordic_stage_10.vhd",
+    "mlcordic_stage_11.vhd",
+    "mlcordic_stage_12.vhd",
+    "mlcordic_stage_13.vhd",
+    "mlcordic_stage_14.vhd",
+    "mlcordic_stage_15.vhd",
+    "mlcordic_stage_16.vhd",
+    "mlcordic_stage_17.vhd",
+    "mlcordic_stage_18.vhd",
+    "mlcordic_stage_19.vhd",
+    "mlcordic_stage_2.vhd",
+    "mlcordic_stage_20.vhd",
+    "mlcordic_stage_3.vhd",
+    "mlcordic_stage_4.vhd",
+    "mlcordic_stage_5.vhd",
+    "mlcordic_stage_6.vhd",
+    "mlcordic_stage_7.vhd",
+    "mlcordic_stage_8.vhd",
+    "mlcordic_stage_9.vhd",
+    "mlcordic_stage_moins_1.vhd",
+    "mlcordic_stage_moins_2.vhd",
+    "mlcordic_stage_moins_3.vhd",
+    "mlcordic_stage_new_13.vhd",
+    "mlcordic_stage_new_4.vhd",
+    "mlRHC.vhd",
+    "mlch_sh_VFIX.vhd",
+    "mlvfix_tanh2.vhd",
+    "mldtanh1.vhd",
+    "mlSubsystem_block.vhd",
+    "mlcordic_VLC_stage_10_block.vhd",
+    "mlcordic_VLC_stage_11_block.vhd",
+    "mlcordic_VLC_stage_12_block.vhd",
+    "mlcordic_VLC_stage_13_block.vhd",
+    "mlcordic_VLC_stage_14_block.vhd",
+    "mlcordic_VLC_stage_15_block.vhd",
+    "mlcordic_VLC_stage_2_block.vhd",
+    "mlcordic_VLC_stage_3_block.vhd",
+    "mlcordic_VLC_stage_4_block.vhd",
+    "mlcordic_VLC_stage_5_block.vhd",
+    "mlcordic_VLC_stage_6_block.vhd",
+    "mlcordic_VLC_stage_7_block.vhd",
+    "mlcordic_VLC_stage_8_block.vhd",
+    "mlcordic_VLC_stage_9_block.vhd",
+    "mlVLC_block1.vhd",
+    "mlVLC_block2.vhd",
+    "mlcordic_stage_0_block.vhd",
+    "mlcordic_stage_1_block.vhd",
+    "mlcordic_stage_10_block.vhd",
+    "mlcordic_stage_11_block.vhd",
+    "mlcordic_stage_12_block.vhd",
+    "mlcordic_stage_13_block.vhd",
+    "mlcordic_stage_14_block.vhd",
+    "mlcordic_stage_15_block.vhd",
+    "mlcordic_stage_16_block.vhd",
+    "mlcordic_stage_17_block.vhd",
+    "mlcordic_stage_18_block.vhd",
+    "mlcordic_stage_19_block.vhd",
+    "mlcordic_stage_2_block.vhd",
+    "mlcordic_stage_20_block.vhd",
+    "mlcordic_stage_3_block.vhd",
+    "mlcordic_stage_4_block.vhd",
+    "mlcordic_stage_5_block.vhd",
+    "mlcordic_stage_6_block.vhd",
+    "mlcordic_stage_7_block.vhd",
+    "mlcordic_stage_8_block.vhd",
+    "mlcordic_stage_9_block.vhd",
+    "mlcordic_stage_moins_1_block.vhd",
+    "mlcordic_stage_moins_2_block.vhd",
+    "mlcordic_stage_moins_3_block.vhd",
+    "mlcordic_stage_new_13_block.vhd",
+    "mlcordic_stage_new_4_block.vhd",
+    "mlRHC_block.vhd",
+    "mlch_sh_VFIX_block.vhd",
+    "mlvfix_tanh2_block.vhd",
+    "mldtanh2.vhd",
+    "mlSubsystem_block1.vhd",
+    "mlcordic_VLC_stage_10_block1.vhd",
+    "mlcordic_VLC_stage_11_block1.vhd",
+    "mlcordic_VLC_stage_12_block1.vhd",
+    "mlcordic_VLC_stage_13_block1.vhd",
+    "mlcordic_VLC_stage_14_block1.vhd",
+    "mlcordic_VLC_stage_15_block1.vhd",
+    "mlcordic_VLC_stage_2_block1.vhd",
+    "mlcordic_VLC_stage_3_block1.vhd",
+    "mlcordic_VLC_stage_4_block1.vhd",
+    "mlcordic_VLC_stage_5_block1.vhd",
+    "mlcordic_VLC_stage_6_block1.vhd",
+    "mlcordic_VLC_stage_7_block1.vhd",
+    "mlcordic_VLC_stage_8_block1.vhd",
+    "mlcordic_VLC_stage_9_block1.vhd",
+    "mlVLC_block3.vhd",
+    "mlVLC_block4.vhd",
+    "mlcordic_stage_0_block1.vhd",
+    "mlcordic_stage_1_block1.vhd",
+    "mlcordic_stage_10_block1.vhd",
+    "mlcordic_stage_11_block1.vhd",
+    "mlcordic_stage_12_block1.vhd",
+    "mlcordic_stage_13_block1.vhd",
+    "mlcordic_stage_14_block1.vhd",
+    "mlcordic_stage_15_block1.vhd",
+    "mlcordic_stage_16_block1.vhd",
+    "mlcordic_stage_17_block1.vhd",
+    "mlcordic_stage_18_block1.vhd",
+    "mlcordic_stage_19_block1.vhd",
+    "mlcordic_stage_2_block1.vhd",
+    "mlcordic_stage_20_block1.vhd",
+    "mlcordic_stage_3_block1.vhd",
+    "mlcordic_stage_4_block1.vhd",
+    "mlcordic_stage_5_block1.vhd",
+    "mlcordic_stage_6_block1.vhd",
+    "mlcordic_stage_7_block1.vhd",
+    "mlcordic_stage_8_block1.vhd",
+    "mlcordic_stage_9_block1.vhd",
+    "mlcordic_stage_moins_1_block1.vhd",
+    "mlcordic_stage_moins_2_block1.vhd",
+    "mlcordic_stage_moins_3_block1.vhd",
+    "mlcordic_stage_new_13_block1.vhd",
+    "mlcordic_stage_new_4_block1.vhd",
+    "mlRHC_block1.vhd",
+    "mlch_sh_VFIX_block1.vhd",
+    "mlvfix_tanh2_block1.vhd",
+    "mldtanh3.vhd",
+    "mlSubsystem_block2.vhd",
+    "mlcordic_VLC_stage_10_block2.vhd",
+    "mlcordic_VLC_stage_11_block2.vhd",
+    "mlcordic_VLC_stage_12_block2.vhd",
+    "mlcordic_VLC_stage_13_block2.vhd",
+    "mlcordic_VLC_stage_14_block2.vhd",
+    "mlcordic_VLC_stage_15_block2.vhd",
+    "mlcordic_VLC_stage_2_block2.vhd",
+    "mlcordic_VLC_stage_3_block2.vhd",
+    "mlcordic_VLC_stage_4_block2.vhd",
+    "mlcordic_VLC_stage_5_block2.vhd",
+    "mlcordic_VLC_stage_6_block2.vhd",
+    "mlcordic_VLC_stage_7_block2.vhd",
+    "mlcordic_VLC_stage_8_block2.vhd",
+    "mlcordic_VLC_stage_9_block2.vhd",
+    "mlVLC_block5.vhd",
+    "mlVLC_block6.vhd",
+    "mlcordic_stage_0_block2.vhd",
+    "mlcordic_stage_1_block2.vhd",
+    "mlcordic_stage_10_block2.vhd",
+    "mlcordic_stage_11_block2.vhd",
+    "mlcordic_stage_12_block2.vhd",
+    "mlcordic_stage_13_block2.vhd",
+    "mlcordic_stage_14_block2.vhd",
+    "mlcordic_stage_15_block2.vhd",
+    "mlcordic_stage_16_block2.vhd",
+    "mlcordic_stage_17_block2.vhd",
+    "mlcordic_stage_18_block2.vhd",
+    "mlcordic_stage_19_block2.vhd",
+    "mlcordic_stage_2_block2.vhd",
+    "mlcordic_stage_20_block2.vhd",
+    "mlcordic_stage_3_block2.vhd",
+    "mlcordic_stage_4_block2.vhd",
+    "mlcordic_stage_5_block2.vhd",
+    "mlcordic_stage_6_block2.vhd",
+    "mlcordic_stage_7_block2.vhd",
+    "mlcordic_stage_8_block2.vhd",
+    "mlcordic_stage_9_block2.vhd",
+    "mlcordic_stage_moins_1_block2.vhd",
+    "mlcordic_stage_moins_2_block2.vhd",
+    "mlcordic_stage_moins_3_block2.vhd",
+    "mlcordic_stage_new_13_block2.vhd",
+    "mlcordic_stage_new_4_block2.vhd",
+    "mlRHC_block2.vhd",
+    "mlch_sh_VFIX_block2.vhd",
+    "mlvfix_tanh2_block2.vhd",
+    "mldtanh4.vhd",
+    "mlSubsystem_block3.vhd",
+    "mlcordic_VLC_stage_10_block3.vhd",
+    "mlcordic_VLC_stage_11_block3.vhd",
+    "mlcordic_VLC_stage_12_block3.vhd",
+    "mlcordic_VLC_stage_13_block3.vhd",
+    "mlcordic_VLC_stage_14_block3.vhd",
+    "mlcordic_VLC_stage_15_block3.vhd",
+    "mlcordic_VLC_stage_2_block3.vhd",
+    "mlcordic_VLC_stage_3_block3.vhd",
+    "mlcordic_VLC_stage_4_block3.vhd",
+    "mlcordic_VLC_stage_5_block3.vhd",
+    "mlcordic_VLC_stage_6_block3.vhd",
+    "mlcordic_VLC_stage_7_block3.vhd",
+    "mlcordic_VLC_stage_8_block3.vhd",
+    "mlcordic_VLC_stage_9_block3.vhd",
+    "mlVLC_block7.vhd",
+    "mlVLC_block8.vhd",
+    "mlcordic_stage_0_block3.vhd",
+    "mlcordic_stage_1_block3.vhd",
+    "mlcordic_stage_10_block3.vhd",
+    "mlcordic_stage_11_block3.vhd",
+    "mlcordic_stage_12_block3.vhd",
+    "mlcordic_stage_13_block3.vhd",
+    "mlcordic_stage_14_block3.vhd",
+    "mlcordic_stage_15_block3.vhd",
+    "mlcordic_stage_16_block3.vhd",
+    "mlcordic_stage_17_block3.vhd",
+    "mlcordic_stage_18_block3.vhd",
+    "mlcordic_stage_19_block3.vhd",
+    "mlcordic_stage_2_block3.vhd",
+    "mlcordic_stage_20_block3.vhd",
+    "mlcordic_stage_3_block3.vhd",
+    "mlcordic_stage_4_block3.vhd",
+    "mlcordic_stage_5_block3.vhd",
+    "mlcordic_stage_6_block3.vhd",
+    "mlcordic_stage_7_block3.vhd",
+    "mlcordic_stage_8_block3.vhd",
+    "mlcordic_stage_9_block3.vhd",
+    "mlcordic_stage_moins_1_block3.vhd",
+    "mlcordic_stage_moins_2_block3.vhd",
+    "mlcordic_stage_moins_3_block3.vhd",
+    "mlcordic_stage_new_13_block3.vhd",
+    "mlcordic_stage_new_4_block3.vhd",
+    "mlRHC_block3.vhd",
+    "mlch_sh_VFIX_block3.vhd",
+    "mlvfix_tanh2_block3.vhd",
+    "mldtanh5.vhd",
+    "mlapprentissage.vhd",
+    "mlmach_learning.vhd"
+  ],
+  "Latency": 0,
+  "ModelGenStatus": {
+    "Version": {
+      "Name": "HDL Coder",
+      "Version": "26.1",
+      "Release": "(R2026a)",
+      "Date": "20-Nov-2025"
+    },
+    "ModelStructuralChecksum": [],
+    "CLI": "%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\nAll HDL code generation parameters\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n\nAXIStreamingTransformFeatureControl                     : 'off'\nAcquireDesignDelaysForEMLOptimizations                  : 'off'\nAdaptivePipelining                                      : 'off'\nAddInputRegister                                        : 'on'\nAddOutputRegister                                       : 'on'\nAddPipelineRegisters                                    : 'off'\nAddRatePort                                             : 'off'\nAddSVGlobalImportStmt                                   : 'off'\nAdderSharingMinimumBitwidth                             : 0\nAllowDelayDistribution                                  : 'on'\nAlteraBackwardIncompatibleSinCosPipeline                : 'off'\nAlteraWorkflow                                          : 'off'\nAsyncResetPort                                          : 'off'\nAutoPlace                                               : 'on'\nAutoRoute                                               : 'on'\nBackannotation                                          : 'off'\nBalanceClockRateOutputPorts                             : 'off'\nBalanceDelays                                           : 'on'\nBalanceDelaysControlsFeedbackLoops                      : 'on'\nBalanceDelaysForTestpoints                              : 'on'\nBalanceDelaysForTunableParam                            : 'on'\nBlockGenerateLabel                                      : '_gen'\nBlocksWithNoCharacterizationFile                        : 'highlightCriticalPathEstimationOffendingBlocks'\nBooleanVectorDownTo                                     : 'on'\nBuildToProtectModel                                     : 'off'\nCPAnnotationFile                                        : ''\nCPGuidanceFile                                          : ''\nCRPDelayBalancingIterLimit                              : 20\nCRPWithoutFlattening                                    : 'on'\nCheckHDL                                                : 'off'\nClearHighlightingFile                                   : 'clearhighlighting'\nClockEdge                                               : 'Rising'\nClockEnableInputPort                                    : 'clk_enable'\nClockEnableOutputPort                                   : 'ce_out'\nClockHighTime                                           : 5\nClockInputPort                                          : 'clk'\nClockInputs                                             : 'Single'\nClockLowTime                                            : 5\nClockProcessPostfix                                     : '_process'\nClockRatePipelineOutputPorts                            : 'off'\nClockRatePipelining                                     : 'on'\nCoSimLibPostfix                                         : '_cosim'\nCoSimModelSetup                                         : 'CosimBlockAndDut'\nCodeGenerationOutput                                    : 'GenerateHDLCode'\nCoefficientMemory                                       : 'Registers'\nCoefficientSource                                       : 'Internal'\nCompactSwitch                                           : 'off'\nCompileStrategy                                         : 'CompileAll'\nComplexImagPostfix                                      : '_im'\nComplexMulElaboration                                   : 'MultiplyAddBlock'\nComplexRealPostfix                                      : '_re'\nConcatenateDelays                                       : 'on'\nConcatenateHDLModules                                   : 'off'\nConditionalizePipeline                                  : 'off'\nCriticalPathEstimation                                  : 'off'\nCriticalPathEstimationFile                              : 'criticalPathEstimated'\nCustomDotPath                                           : ''\nCustomFileFooterComment                                 : ''\nCustomFileHeaderComment                                 : ''\nDALUTPartition                                          : -1\nDARadix                                                 : 2\nDateComment                                             : 'on'\nDelayAbsorption                                         : 'on'\nDelayElaborationLimit                                   : 20\nDelaySizeThreshold                                      : 10000\nDeleteUnusedBlocks                                      : 'on'\nDeleteUnusedPorts                                       : 'on'\nDetectBlackBoxNameCollision                             : 'Warning'\nDistributedPipelining                                   : 'off'\nDistributedPipeliningBarriers                           : 'on'\nDistributedPipeliningBarriersFile                       : 'highlightDistributedPipeliningBarriers'\nDistributedPipeliningPrecision                          : -1\nDistributedPipeliningPriority                           : 'Numerical Integrity'\nDownToArrayIndexing                                     : 'off'\nDvMaxProcessTime                                        : 300\nEDAScriptGeneration                                     : 'on'\nEnableComments                                          : 'on'\nEnableFPGAWorkflow                                      : 'off'\nEnablePrefix                                            : 'enb'\nEnableTestpoints                                        : 'off'\nEntityConflictPostfix                                   : '_block'\nEnumEncodingScheme                                      : 'default'\nErrorCheckReport                                        : 'on'\nErrorMargin                                             : 4\nExtraEffortMargin                                       : 1\nFPGAWorkflowParameters                                  : []\nFPToleranceStrategy                                     : 'DEFAULT'\nFPToleranceValue                                        : 1e-07\nFamilyDevicePackageSpeed                                : {}\nFloatingPointTargetConfiguration                        : hdlcoder.FloatingPointTargetConfig\nFoldDelaysToConstant                                    : 'on'\nForceClock                                              : 'on'\nForceClockEnable                                        : 'on'\nForceReset                                              : 'on'\nFrameToSampleConversion                                 : 'off'\nFunctionallyEquivalentRetiming                          : 'on'\nGainMultipliers                                         : 'Multiplier'\nGatewayoutWithDTC                                       : 'off'\nGenDUTPortForTunableParam                               : 'on'\nGenerateAIEngineCode                                    : 'off'\nGenerateCoSimBlock                                      : 'off'\nGenerateCoSimModel                                      : 'None'\nGenerateCodeInfo                                        : 'off'\nGenerateFILBlock                                        : 'off'\nGenerateHDLCode                                         : 'on'\nGenerateHDLForPhysicalModels                            : 'off'\nGenerateHDLTestBench                                    : 'on'\nGenerateModel                                           : 'on'\nGenerateRTLLintReport                                   : 'off'\nGenerateRecordType                                      : 'off'\nGenerateSVDPITestBench                                  : 'None'\nGenerateTB                                              : 'off'\nGenerateTargetComps                                     : 'on'\nGenerateValidSignalInterface                            : 'off'\nGenerateValidationModel                                 : 'off'\nGeneratedModelName                                      : ''\nGeneratedModelNamePrefix                                : 'gm_'\nGuidedRetiming                                          : 'off'\nHDLCodeCoverage                                         : 'off'\nHDLCodingStandard                                       : 'None'\nHDLCodingStandardCustomizations                         : []\nHDLCompileFilePostfix                                   : '_compile.do'\nHDLCompileInit                                          : 'vlib %s\\n'\nHDLCompileTerm                                          : ''\nHDLCompileVHDLCmd                                       : 'vcom %s %s\\n'\nHDLCompileVerilogCmd                                    : 'vlog %s %s\\n'\nHDLDTO                                                  : 'off'\nHDLFloat2Fixed                                          : []\nHDLGenerateWebview                                      : 'off'\nHDLLintCmd                                              : ''\nHDLLintInit                                             : ''\nHDLLintTerm                                             : ''\nHDLLintTool                                             : 'None'\nHDLMapFilePostfix                                       : '_map.txt'\nHDLMapSeparator                                         : ''\nHDLOptLoopBudgetCheckRuntimeFeatureControl              : 'on'\nHDLSimCmd                                               : 'vsim -voptargs=+acc %s.%s\\n'\nHDLSimFilePostfix                                       : '_sim.do'\nHDLSimInit                                              : 'onbreak resume\\nonerror resume\\n'\nHDLSimProjectCmd                                        : 'project addfile %s\\n'\nHDLSimProjectFilePostfix                                : '_init.do'\nHDLSimProjectInit                                       : 'project new . %s work\\n'\nHDLSimProjectTerm                                       : 'project compileall\\n'\nHDLSimTerm                                              : 'run -all\\n'\nHDLSimViewWaveCmd                                       : 'add wave sim:%s\\n'\nHDLSubsystem                                            : 'mach_learning'\nHDLSynthCmd                                             : ''\nHDLSynthFilePostfix                                     : ''\nHDLSynthInit                                            : ''\nHDLSynthLibCmd                                          : ''\nHDLSynthLibSpec                                         : ''\nHDLSynthTerm                                            : ''\nHDLSynthTool                                            : 'None'\nHDLWFSmartbuild                                         : 'on'\nHardwarePipeliningCharacterizationFile                  : ''\nHardwarePipeliningParamWarning                          : 0\nHierarchicalDistPipelining                              : 'off'\nHighlightAncestors                                      : 'on'\nHighlightClockRatePipeliningDiagnostic                  : 'on'\nHighlightClockRatePipeliningFile                        : 'highlightClockRatePipelining'\nHighlightColor                                          : 'cyan'\nHighlightDelayAbsorptionDiagnostic                      : 'on'\nHighlightDelayAbsorptionDiagnosticFile                  : 'highlightDelayAbsorption'\nHighlightFeedbackLoops                                  : 'on'\nHighlightFeedbackLoopsFile                              : 'highlightFeedbackLoop'\nHighlightLUTPipeliningDiagnostic                        : 'on'\nHighlightLUTPipeliningDiagnosticFile                    : 'highlightLUTPipeliningDiagnostic'\nHighlightRemovedDeadBlocks                              : 'on'\nHoldInputDataBetweenSamples                             : 'on'\nHoldTime                                                : 2\nIOThreshold                                             : 5000\nIPCoreReport                                            : 'off'\nIPCores                                                 : \nIgnoreDataChecking                                      : 0\nIncrementalCodeGenForTopModel                           : 'off'\nInferControlPorts                                       : 'off'\nInitializeBlockRAM                                      : 'on'\nInitializeRealPort                                      : 'off'\nInitializeTestBenchInputs                               : 'off'\nInlineConfigurations                                    : 'on'\nInlineHDLCode                                           : 'off'\nInlineMATLABBlockCode                                   : 'off'\nInlineSubsystems                                        : 'on'\nInlineTBConstantIOData                                  : 'on'\nInputComplex                                            : 'off'\nInputDataInterval                                       : 0\nInputDataType                                           : []\nInputFIFOSize                                           : 10\nInputProcessingOrder                                    : 'RowMajor'\nInputType                                               : 'std_logic_vector'\nInstanceGenerateLabel                                   : '_gen'\nInstancePostfix                                         : ''\nInstancePrefix                                          : 'u_'\nInterBlkHorzScale                                       : 1.7\nInterBlkVertScale                                       : 1.2\nLUTMapToRAM                                             : 'on'\nLatencyConstraint                                       : 0\nLayoutStyle                                             : 'AutoArrange'\nLegacyGuidedRetiming                                    : 'off'\nLintTool                                                : 'No lint tool specified'\nLoopUnrolling                                           : 'off'\nML2PIR                                                  : 'off'\nMapPipelineDelaysToRAM                                  : 'off'\nMapVectorPortToStream                                   : 'off'\nMaskParameterAsGeneric                                  : 'off'\nMaxComputationLatency                                   : 1\nMaxOversampling                                         : Inf\nMaximumLatency                                          : Inf\nMergeDelaysOnFanouts                                    : 'on'\nMinDelaysRequiredAtLocalMultirateOutput                 : 1\nMinimizeClockEnables                                    : 'off'\nMinimizeGlobalResets                                    : 'off'\nMinimizeIntermediateSignals                             : 'off'\nModelName                                               : ''\nModulePrefix                                            : 'ml'\nMulticyclePathConstraints                               : 'off'\nMulticyclePathInfo                                      : 'off'\nMultifileTestBench                                      : 'off'\nMultiplierPartitioningThreshold                         : Inf\nMultiplierPromotionThreshold                            : 0\nMultiplierSharingMinimumBitwidth                        : 0\nMultiplyAddSharingMinimumBitwidth                       : 0\nNativeFloatingPoint                                     : 'on'\nNoResetInitScript                                       : 'noresetinitscript.tcl'\nNoResetInitializationMode                               : 'InsideModule'\nNumCriticalPathsEstimated                               : 1\nObfuscateGeneratedHDLCode                               : 'off'\nOptimBetweenMATLABAndSimulink                           : 'off'\nOptimizationData                                        : ''\nOptimizationReport                                      : 'on'\nOptimizeBusDelayBalancing                               : 'on'\nOptimizeConstants                                       : 'on'\nOptimizeFixedPointConstants                             : 'off'\nOptimizeHDLIP                                           : 'off'\nOptimizeMdlGen                                          : 'on'\nOptimizeTimingController                                : 'on'\nOutputFIFOSize                                          : 10\nOutputGenerateLabel                                     : 'outputgen'\nOutputType                                              : 'Same as input type'\nOversampling                                            : 1\nPackagePostfix                                          : '_pac'\nPhysicalModelingHDLConfiguration                        : []\nPipelineDistributionPriority                            : 'Numerical Integrity'\nPipelinePostfix                                         : '_pipe'\nPreserveDesignDelays                                    : 'off'\nProductOfElementsStyle                                  : 'linear'\nProjectFolder                                           : ''\nRAMArchitecture                                         : 'WithClockEnable'\nRAMMappingThreshold                                     : 256\nRAMStyleAttributeName                                   : ''\nRecommendations                                         : 'off'\nReduceMatchingDelays                                    : 'on'\nReferenceDesign                                         : ''\nReferenceDesignParameter                                : {}\nReferenceDesignPath                                     : ''\nRemoveRedundantCounters                                 : 'on'\nRemoveResetFrom                                         : 'None'\nReplaceUnitDelayWithIntegerDelay                        : 'on'\nRequirementComments                                     : 'on'\nReservedWordPostfix                                     : '_rsvd'\nResetAssertedLevel                                      : 'Active-high'\nResetInputPort                                          : 'reset_x'\nResetLength                                             : 2\nResetType                                               : 'Asynchronous'\nResourceReport                                          : 'on'\nRetimingCP                                              : 'off'\nRetimingCPFile                                          : 'highlightRetimingCP'\nRetimingDetails                                         : 'on'\nReuseAccum                                              : 'off'\nReuseCommonOperations                                   : 'off'\nRoutingFudgeFactor                                      : 0.5\nRuntimeReport                                           : 'off'\nSLPABackEdgeFile                                        : 'staticLatLoopBackEdge'\nSLPAFile                                                : 'staticLatPathAnalysis'\nSLPAGMMapMATFile                                        : 'staticLatGMMap'\nSLPALoopsFile                                           : 'staticLatLoops'\nSafeZeroConcat                                          : 'on'\nSamplesPerCycle                                         : 1\nScalarizePorts                                          : 'off'\nScalarizedPortIndexing                                  : 'Zero-based'\nScheduleZeroProtection                                  : 'on'\nSerialPartition                                         : -1\nSerializerRatioThreshold                                : 8192\nSetLUTPipeliningOffScriptFile                           : 'setLUTPipelineOffScript'\nShareAdders                                             : 'off'\nShareAtomicSubsystems                                   : 'on'\nShareCounterSerDes                                      : 'off'\nShareFloatingPointIPs                                   : 'on'\nShareMATLABBlocks                                       : 'on'\nShareMultipliers                                        : 'on'\nShareMultiplyAdds                                       : 'on'\nShowCodeGenPIR                                          : 'off'\nSignalNamesMangling                                     : 'off'\nSimIndexCheck                                           : 'off'\nSimulationLibPath                                       : ''\nSimulationTool                                          : 'Mentor Graphics ModelSim'\nSimulatorFlags                                          : ''\nSplitArchFilePostfix                                    : '_arch'\nSplitEntityArch                                         : 'off'\nSplitEntityFilePostfix                                  : '_entity'\nSplitMooreChartStateUpdate                              : 'on'\nStabilizeInputsForAperiodicRate                         : 'on'\nStaticLatencyPathAnalysis                               : 'off'\nStringTypeSupport                                       : 'off'\nSubsystemReuse                                          : 'Atomic only'\nSumOfElementsStyle                                      : 'linear'\nSynthesisAttributes                                     : {}\nSynthesisOffDirective                                   : ''\nSynthesisOnDirective                                    : ''\nSynthesisProjectAdditionalFiles                         : ''\nSynthesisTool                                           : ''\nSynthesisToolChipFamily                                 : ''\nSynthesisToolDeviceName                                 : ''\nSynthesisToolPackageName                                : ''\nSynthesisToolSpeedValue                                 : ''\nSystemVerilogFileExtension                              : '.sv'\nTCCounterLimitCompOp                                    : '>='\nTapDelayNoElab                                          : 'on'\nTargetDirectory                                         : '/MATLAB Drive'\nTargetFrequency                                         : 100\nTargetLanguage                                          : 'VHDL'\nTargetPlatform                                          : ''\nTargetSubdirectory                                      : 'Model'\nTestBenchClockEnableDelay                               : 1\nTestBenchCoeffStimulus                                  : []\nTestBenchDataPostfix                                    : '_data'\nTestBenchFracDelayStimulus                              : []\nTestBenchInitializeInputs                               : 'off'\nTestBenchName                                           : 'filter_tb'\nTestBenchPostfix                                        : '_tb'\nTestBenchRateStimulus                                   : []\nTestBenchReferencePostFix                               : '_ref'\nTestBenchStimulus                                       : []\nTestBenchStimulusSource                                 : 'TestbenchAroundDUT'\nTestBenchUserStimulus                                   : []\nTimescale                                               : '`timescale 1 ns / 1 ns'\nTimingControllerArch                                    : 'default'\nTimingControllerPostfix                                 : '_tc'\nTimingDatabaseDirectory                                 : ''\nToolName                                                : ''\nTraceability                                            : 'off'\nTraceabilityProcessing                                  : 'off'\nTraceabilityStyle                                       : 'Line Level'\nTransformDelaysWithControlLogic                         : 'on'\nTransformNonZeroInitValDelay                            : 'on'\nTreatBalanceDelaysOffAs                                 : 'Warning'\nTreatDelayBalancingFailureAs                            : 'Error'\nTreatIOThresholdAs                                      : 'Error'\nTreatRatesAsHardwareRates                               : 'off'\nTreatRealsInGeneratedCodeAs                             : 'Error'\nTriggerAsClock                                          : 'off'\nTriggerAsClockWithoutSyncRegisters                      : 'on'\nTurnkeyWorkflow                                         : 'off'\nUniqueGlobalSchedulingCounters                          : 'on'\nUseAggregatesForConst                                   : 'off'\nUseArrangeSystem                                        : 'off'\nUseDotLayout                                            : 'off'\nUseFileIOInTestBench                                    : 'on'\nUseFloatingPoint                                        : 'on'\nUseMatrixTypesInEML                                     : 'on'\nUsePipelinedToolboxFunctions                            : 'on'\nUseRisingEdge                                           : 'off'\nUseSingleLibrary                                        : 'off'\nUseSynthesisEstimatesForDistributedPipelining           : 'off'\nUseVerilogTimescale                                     : 'on'\nUserComment                                             : ''\nVHDLArchitectureName                                    : 'rtl'\nVHDLFileExtension                                       : '.vhd'\nVHDLLibraryName                                         : 'work'\nValidationModelNameSuffix                               : '_vnl'\nVectorPrefix                                            : 'vector_of_'\nVerbosity                                               : 1\nVerilogFileExtension                                    : '.v'\nWorkflow                                                : 'Generic ASIC/FPGA'\nXilinxSimulatorLibPath                                  : ''\nnfpDenormals                                            : 'DEFAULT'\nnfpLatency                                              : 'DEFAULT'\nsavepirtoscript                                         : 'off'\nsharedmulsign                                           : 'Signed'\nshareequalwl                                            : 'on'\nsschdlMatrixProductSumCustomLatency                     : -1\n\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\nNon default settings\n%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%\n\nHDLSubsystem                                            : 'mach_learning'\nModulePrefix                                            : 'ml'\nPackagePostfix                                          : '_pac'\nResetInputPort                                          : 'reset_x'\nTargetDirectory                                         : '/MATLAB Drive'\nTargetFrequency                                         : 100\n",
+    "ModelTopLevelHDLParams": [],
+    "TopModelNonStructuralData": {
+      "SimulationMode": "normal",
+      "StartTime": "0.0",
+      "StopTime": "10.0",
+      "SolverType": "Fixed-step",
+      "Solver": "FixedStepDiscrete"
+    },
+    "DelayData": {
+      "m_sampleTime": 0,
+      "m_delays": 0,
+      "m_valid": true
+    },
+    "TopNetworkPortInfo": {
+      "inputPorts": [
+        {
+          "Name": "v1",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 0,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "b5",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 1,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "v2",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 2,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "v3",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 3,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "v4",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 4,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "a1",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 5,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "a2",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 6,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "a3",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 7,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "a4",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 8,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "y_pred",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 9,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "y_port",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 10,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "x1",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 11,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "x2",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 12,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "w11",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 13,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "w12",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 14,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "w21",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 15,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "w22",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 16,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "w31",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 17,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "w32",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 18,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "w41",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 19,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "w42",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 20,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "b1",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 21,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "b2",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 22,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "b3",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 23,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "b4",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 24,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        }
+      ],
+      "outputPorts": [
+        {
+          "Name": "new_v1",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 0,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_v2",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 1,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_v3",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 2,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_v4",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 3,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_b5",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 4,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_w11",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 5,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_w12",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 6,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_w21",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 7,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_w22",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 8,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_w31",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 9,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_w32",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 10,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_w41",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 11,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_w42",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 12,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_b1",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 13,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_b2",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 14,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_b3",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 15,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        },
+        {
+          "Name": "new_b4",
+          "Rate": 0.2,
+          "Kind": "data",
+          "PortIndex": 16,
+          "IsComplex": false,
+          "Testpoint": false,
+          "TunableName": "",
+          "Latency": -1
+        }
+      ]
+    }
+  },
+  "PhaseCycles": [
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0,
+    0
+  ],
+  "ResourceSummary": {
+    "multipliers": 41,
+    "addersSubtractors": 1184,
+    "registers": 0,
+    "oneBitRegisters": 0,
+    "rams": 0,
+    "multiplexers": 618,
+    "IOBits": 705,
+    "staticShiftOperators": 415,
+    "dynamicShiftOperators": 0
+  }
+}
